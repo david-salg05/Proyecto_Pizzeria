@@ -3,7 +3,7 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.DrawerCli_Controller">
    <children>
       <BorderPane prefHeight="200.0" prefWidth="200.0">
          <left>
@@ -11,15 +11,18 @@
                <children>
                   <AnchorPane prefHeight="418.0" prefWidth="143.0">
                      <children>
-                        <Button layoutX="47.0" layoutY="126.0" mnemonicParsing="false" text="Inicio" />
-                        <Button layoutX="47.0" layoutY="174.0" mnemonicParsing="false" text="Carta" />
-                        <Button layoutX="46.0" layoutY="220.0" mnemonicParsing="false" text="Mis pedidos" />
-                        <Button layoutX="46.0" layoutY="272.0" mnemonicParsing="false" text="Mi perfil" />
-                        <Button layoutX="46.0" layoutY="321.0" mnemonicParsing="false" text="Cerrar sesión" />
+                        <Button fx:id="inicio" layoutX="47.0" layoutY="126.0" mnemonicParsing="false" onAction="#mostrarInicio" text="Inicio" />
+                        <Button fx:id="carta" layoutX="47.0" layoutY="174.0" mnemonicParsing="false" onAction="#mostrarCarta" text="Carta" />
+                        <Button fx:id="pedidos" layoutX="46.0" layoutY="220.0" mnemonicParsing="false" onAction="#mostrarPedidos" text="Mis pedidos" />
+                        <Button fx:id="perfil" layoutX="46.0" layoutY="272.0" mnemonicParsing="false" onAction="#mostrarPerfil" text="Mi perfil" />
+                        <Button layoutX="46.0" layoutY="321.0" mnemonicParsing="false" onAction="#cerrarSesion" text="Cerrar sesión" />
                      </children>
                   </AnchorPane>
                </children>
             </VBox>
-         </left></BorderPane>
+         </left>
+         <center>
+            <StackPane fx:id="contenedorContenido" prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+         </center></BorderPane>
    </children>
 </StackPane>

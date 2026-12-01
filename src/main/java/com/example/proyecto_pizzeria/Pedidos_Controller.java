@@ -32,9 +32,6 @@ public class Pedidos_Controller {
     private TableColumn<Pedido, String> estado;
 
     @FXML
-    private TableColumn<Pedido, Void> acciones;
-
-    @FXML
     public void initialize() {
 
         cliente.setCellValueFactory(new PropertyValueFactory<>("cliente"));

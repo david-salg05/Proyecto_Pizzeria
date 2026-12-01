@@ -508,4 +508,35 @@ public class UsuarioDAO {
 
         return resultado > 0;
     }
+
+    public static ArrayList<Pedido> devolverPedidosCliente(Usuario us) throws SQLException {
+        String sql = "SELECT pe.fecha, pi.nombre AS pizza, pe.precio, pe.estado FROM pedidos pe INNER JOIN usuarios u ON pe.id_usuario = u.id INNER JOIN pizzas pi ON pe.id_pizza = pi.id WHERE u.usuario = ?;";
+
+        Connection con = conexionBD.abrirConexion();
+        PreparedStatement ps = con.prepareStatement(sql);
+
+        ps.setString(1, us.getUsuario());
+
+        ResultSet rs = ps.executeQuery();
+
+        ArrayList<Pedido> lista = new ArrayList<>();
+
+        while (rs.next()) {
+
+            Pedido pedido = new Pedido(
+                    rs.getString("fecha"),
+                    rs.getString("pizza"),
+                    rs.getString("precio"),
+                    rs.getString("estado")
+            );
+
+            lista.add(pedido);
+        }
+
+        rs.close();
+        ps.close();
+        con.close();
+
+        return lista;
+    }
 }

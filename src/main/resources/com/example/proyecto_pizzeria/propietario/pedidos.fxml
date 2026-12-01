@@ -13,11 +13,10 @@
       </Label>
       <TableView fx:id="tablaPedidos" layoutX="64.0" layoutY="100.0" prefHeight="200.0" prefWidth="480.0">
         <columns>
-          <TableColumn fx:id="cliente" prefWidth="96.66665649414062" text="Cliente" />
-          <TableColumn fx:id="fecha" prefWidth="95.33331298828125" text="Fecha" />
-            <TableColumn fx:id="pizzas" prefWidth="101.3333740234375" text="Pizzas" />
-            <TableColumn fx:id="estado" prefWidth="94.0" text="Estado" />
-            <TableColumn fx:id="acciones" prefWidth="94.6666259765625" text="Acciones" />
+          <TableColumn fx:id="cliente" prefWidth="106.66669464111328" text="Cliente" />
+          <TableColumn fx:id="fecha" prefWidth="125.33332824707031" text="Fecha" />
+            <TableColumn fx:id="pizzas" prefWidth="122.0" text="Pizzas" />
+            <TableColumn fx:id="estado" prefWidth="124.66665649414062" text="Estado" />
         </columns>
       </TableView>
    </children>

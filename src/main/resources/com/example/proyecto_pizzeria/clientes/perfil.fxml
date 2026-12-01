@@ -2,10 +2,22 @@
 
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
-
+<?import javafx.scene.text.*?>
 
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.main.clientes.Perfil_Controller">
    <children>
-      <Label text="Perfil" />
+      <Label layoutX="216.0" layoutY="55.0" text="Modificar perfil">
+         <font>
+            <Font size="25.0" />
+         </font></Label>
+      <Label layoutX="138.0" layoutY="111.0" text="Nombre y apellidos:" />
+      <Label layoutX="138.0" layoutY="160.0" text="Nombre de usuario:" />
+      <Label layoutX="138.0" layoutY="209.0" text="Correo electrónico:" />
+      <Label layoutX="138.0" layoutY="252.0" text="Contraseña:" />
+      <Button layoutX="274.0" layoutY="321.0" mnemonicParsing="false" onAction="#guardar" text="Guardar" />
+      <TextField fx:id="nombre" layoutX="265.0" layoutY="107.0" />
+      <TextField fx:id="usuario" layoutX="265.0" layoutY="156.0" />
+      <TextField fx:id="correo" layoutX="265.0" layoutY="205.0" />
+      <TextField fx:id="contrasenha" layoutX="265.0" layoutY="256.0" />
    </children>
 </AnchorPane>

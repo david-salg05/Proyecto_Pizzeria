@@ -77,6 +77,9 @@ public class Login_Controller {
                 stage.setScene(scene);
                 stage.show();
             }else{
+
+                usuarioActual = UsuarioDAO.devolverUsuario(usu, contr);
+
                 FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("drawerCli.fxml"));
                 Scene scene = new Scene(fxmlLoader.load(), 600, 440);
                 Stage stage = (Stage)((Node)(actionEvent.getSource())).getScene().getWindow();
