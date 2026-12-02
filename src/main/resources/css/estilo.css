@@ -1,86 +1,95 @@
-/* Fondo crema cálido */
+/* Fondo de la ventana */
 .root {
     -fx-background-color: #F7EFE2;
-    -fx-font-family: "Segoe UI", Arial, sans-serif;
 }
 
-/* Título principal ("INICIAR SESIÓN") */
+/* Título principal*/
 .label {
     -fx-text-fill: #2B1B12;
     -fx-font-size: 18px;
     -fx-font-weight: bold;
+    -fx-font-family: "Georgia", "Times New Roman", serif;
 }
 
-/* Label secundario ("¿No tienes cuenta?") */
-.label.sec {
+/* Label secundario*/
+.label.secundario {
     -fx-text-fill: #7D6857;
     -fx-font-size: 11px;
-    -fx-font-weight: normal;
+    -fx-font-family: "Georgia", "Times New Roman", serif;
 }
 
-/* Campos de texto blancos */
+/* TextField con forma redondeada */
 .text-field, .password-field {
     -fx-background-color: #FFFFFF;
     -fx-text-fill: #2B1B12;
     -fx-prompt-text-fill: #9C8878;
     -fx-border-color: #DFD1BE;
     -fx-border-width: 1.5px;
-    -fx-border-radius: 8px;
-    -fx-background-radius: 8px;
-    -fx-padding: 8px 12px;
-    -fx-font-size: 13px;
-    -fx-pref-width: 220px;
-    -fx-max-width: 220px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-font-family: "Georgia", "Times New Roman", serif;
+    -fx-padding: 6px 12px;
 }
 
-/* Estado al hacer clic en el campo (con punto) */
-.text-field.focused, .password-field.focused {
-    -fx-border-color: #C73B28;
-    -fx-effect: dropshadow(three-pass-box, rgba(199, 59, 40, 0.15), 6, 0, 0, 0);
-}
-
-/* Botón principal ("Entrar") */
+/* Botones */
 .button {
     -fx-background-color: #C73B28;
     -fx-text-fill: #FFFDF9;
     -fx-font-size: 13px;
     -fx-font-weight: bold;
-    -fx-background-radius: 8px;
-    -fx-border-radius: 8px;
-    -fx-padding: 8px 16px;
-    -fx-pref-width: 160px;
-    -fx-max-width: 160px;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-font-family: "Georgia", "Times New Roman", serif;
     -fx-cursor: hand;
 }
 
 .button:hover {
     -fx-background-color: #A32C1C;
-    -fx-effect: dropshadow(three-pass-box, rgba(43, 27, 18, 0.25), 6, 0, 0, 2);
 }
 
-/* Estado al presionar el botón (con punto) */
-.button.pressed {
-    -fx-background-color: #822013;
-}
-
-/* Botón secundario ("Registrarse") */
-.button.sec {
-    -fx-background-color: transparent;
-    -fx-border-color: #C73B28;
-    -fx-border-width: 1.5px;
-    -fx-text-fill: #C73B28;
-    -fx-font-size: 12px;
-    -fx-padding: 6px 14px;
-    -fx-pref-width: 130px;
-    -fx-max-width: 130px;
-}
-
-.button.sec:hover {
+/* Fondo del drawer */
+.fondo_drawer {
     -fx-background-color: #C73B28;
+    -fx-border-color: #A32C1C;
+    -fx-border-width: 0 1.5px 0 0;
+}
+
+/* Botones del drawer */
+.boton_drawer {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFDF9;
+    -fx-font-size: 13px;
+    -fx-font-family: "Georgia", "Times New Roman", serif;
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+    -fx-padding: 8px 12px;
+    -fx-background-radius: 10px;
+}
+
+
+.boton_drawer:hover {
+    -fx-background-color: rgba(255, 253, 249, 0.2);
     -fx-text-fill: #FFFDF9;
 }
 
-.button.sec.pressed {
-    -fx-background-color: #822013;
-    -fx-text-fill: #FFFDF9;
+/* Botón de cerrar sesión en el drawer */
+.boton_drawer_cs {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FDE8E5;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Georgia", "Times New Roman", serif;
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+    -fx-padding: 8px 12px;
+    -fx-background-radius: 10px;
+}
+
+.boton_drawer_cs:hover {
+    -fx-background-color: #FFFDF9;
+    -fx-text-fill: #A32C1C;
+}
+
+.fondo_VBox {
+    -fx-background-color: #FFFFFF;
 }

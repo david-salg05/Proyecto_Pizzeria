@@ -66,7 +66,7 @@ public class DrawerCli_Controller {
     //Funcion que vuelve a la ventana de login
     public void cerrarSesion(ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("login.fxml"));
-        Scene scene = new Scene(fxmlLoader.load(), 600, 440);
+        Scene scene = new Scene(fxmlLoader.load(), 600, 400);
         Stage stage = (Stage)((Node)(actionEvent.getSource())).getScene().getWindow();
 
         stage.setTitle("Bella Pizza");

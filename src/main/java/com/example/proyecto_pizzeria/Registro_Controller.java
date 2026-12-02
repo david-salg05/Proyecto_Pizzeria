@@ -33,7 +33,7 @@ public class Registro_Controller {
 
     public void volver(ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("login.fxml"));
-        Scene scene = new Scene(fxmlLoader.load(), 600, 440);
+        Scene scene = new Scene(fxmlLoader.load(), 600, 400);
         Stage stage = (Stage)((Node)(actionEvent.getSource())).getScene().getWindow();
 
         stage.setTitle("Bella Pizza");
@@ -79,7 +79,7 @@ public class Registro_Controller {
             alert.showAndWait();
 
             FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("login.fxml"));
-            Scene scene = new Scene(fxmlLoader.load(), 600, 440);
+            Scene scene = new Scene(fxmlLoader.load(), 600, 400);
             Stage stage = (Stage)((Node)(actionEvent.getSource())).getScene().getWindow();
 
             stage.setTitle("Bella Pizza - Cliente");

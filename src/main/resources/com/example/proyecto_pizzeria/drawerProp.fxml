@@ -1,23 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
 <StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.DrawerProp_Controller">
    <children>
-      <BorderPane prefHeight="200.0" prefWidth="200.0">
+      <BorderPane prefHeight="200.0" prefWidth="200.0" stylesheets="@../../../css/estilo.css">
          <left>
             <VBox prefHeight="400.0" prefWidth="146.0" BorderPane.alignment="CENTER">
                <children>
-                  <AnchorPane prefHeight="401.0" prefWidth="121.0">
+                  <AnchorPane prefHeight="401.0" prefWidth="121.0" styleClass="fondo_drawer">
                      <children>
-                        <Button fx:id="inicio" layoutX="49.0" layoutY="83.0" mnemonicParsing="false" onAction="#mostrarInicio" text="Inicio" />
-                        <Button fx:id="pizzas" layoutX="47.0" layoutY="122.0" mnemonicParsing="false" onAction="#mostrarPizzas" text="Pizzas" />
-                        <Button fx:id="clientes" layoutX="47.0" layoutY="165.0" mnemonicParsing="false" onAction="#mostrarClientes" text="Clientes" />
-                        <Button fx:id="pedidos" layoutX="47.0" layoutY="254.0" mnemonicParsing="false" onAction="#mostrarPedidos" text="Pedidos" />
-                        <Button fx:id="topClientes" layoutX="49.0" layoutY="208.0" mnemonicParsing="false" onAction="#mostrarTopClientes" text="Top Clientes" />
-                        <Button layoutX="47.0" layoutY="345.0" mnemonicParsing="false" onAction="#cerrarSesion" text="Cerrar Sesión" />
-                        <Button fx:id="perfil" layoutX="47.0" layoutY="301.0" mnemonicParsing="false" onAction="#mostrarPerfil" text="Mi perfil" />
+                        <Button fx:id="inicio" layoutX="39.0" layoutY="89.0" mnemonicParsing="false" onAction="#mostrarInicio" styleClass="boton_drawer" text="Inicio" />
+                        <Button fx:id="pizzas" layoutX="38.0" layoutY="127.0" mnemonicParsing="false" onAction="#mostrarPizzas" styleClass="boton_drawer" text="Pizzas" />
+                        <Button fx:id="clientes" layoutX="32.0" layoutY="168.0" mnemonicParsing="false" onAction="#mostrarClientes" styleClass="boton_drawer" text="Clientes" />
+                        <Button fx:id="pedidos" layoutX="34.0" layoutY="256.0" mnemonicParsing="false" onAction="#mostrarPedidos" styleClass="boton_drawer" text="Pedidos" />
+                        <Button fx:id="topClientes" layoutX="18.0" layoutY="212.0" mnemonicParsing="false" onAction="#mostrarTopClientes" styleClass="boton_drawer" text="Top Clientes" />
+                        <Button layoutX="14.0" layoutY="345.0" mnemonicParsing="false" onAction="#cerrarSesion" styleClass="boton_drawer_cs" text="Cerrar Sesión" />
+                        <Button fx:id="perfil" layoutX="31.0" layoutY="301.0" mnemonicParsing="false" onAction="#mostrarPerfil" styleClass="boton_drawer" text="Mi perfil" />
+                        <ImageView fitHeight="77.0" fitWidth="85.0" layoutX="32.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../imagenes/Porcion_pizza.png" />
+                           </image>
+                        </ImageView>
                      </children></AnchorPane>
                </children>
             </VBox>

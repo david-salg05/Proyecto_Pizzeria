@@ -7,16 +7,16 @@
 
 <AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../css/estilo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.Login_Controller">
    <children>
-      <Label layoutX="341.0" layoutY="40.0" text="INICIAR SESIÓN" />
-      <TextField fx:id="usuario" layoutX="338.0" layoutY="90.0" promptText="Usuario" />
-      <TextField fx:id="contrasenha" layoutX="337.0" layoutY="154.0" promptText="Contraseña" />
-      <Button layoutX="360.0" layoutY="216.0" mnemonicParsing="false" onAction="#entrar" prefHeight="25.0" prefWidth="143.0" text="Entrar" />
-      <Label layoutX="276.0" layoutY="272.0" text="----- ¿No tienes cuenta? ----">
+      <Label layoutX="374.0" layoutY="46.0" text="INICIAR SESIÓN" />
+      <TextField fx:id="usuario" layoutX="370.0" layoutY="92.0" promptText="Usuario" />
+      <TextField fx:id="contrasenha" layoutX="370.0" layoutY="151.0" promptText="Contraseña" />
+      <Button layoutX="382.0" layoutY="219.0" mnemonicParsing="false" onAction="#entrar" prefHeight="25.0" prefWidth="143.0" text="Entrar" />
+      <Label layoutX="398.0" layoutY="274.0" styleClass="secundario" text=" ¿No tienes cuenta? ">
          <font>
-            <Font size="16.0" />
+            <Font size="10.0" />
          </font></Label>
-      <Button layoutX="360.0" layoutY="321.0" mnemonicParsing="false" onAction="#registrarse" prefHeight="25.0" prefWidth="143.0" text="Registrarse" />
-      <ImageView fitHeight="416.0" fitWidth="306.0" layoutY="-5.0" pickOnBounds="true" preserveRatio="true">
+      <Button layoutX="382.0" layoutY="312.0" mnemonicParsing="false" onAction="#registrarse" prefHeight="25.0" prefWidth="143.0" text="Registrarse" />
+      <ImageView fitHeight="400.0" fitWidth="300.0" layoutY="1.0" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@../../../imagenes/IniciarSesion.jpg" />
          </image></ImageView>

@@ -72,7 +72,7 @@ public class Pizzas_Controller {
                                 getClass().getResource("modificarPizza.fxml")
                         );
 
-                        Scene scene = new Scene(fxmlLoader.load(), 600, 440);
+                        Scene scene = new Scene(fxmlLoader.load(), 600, 400);
 
                         // Obtengo el controller de la ventana de modificación
                         ModificarPizza_Controller controller = fxmlLoader.getController();
@@ -124,7 +124,7 @@ public class Pizzas_Controller {
                 getClass().getResource("nuevaPizza.fxml")
         );
 
-        Scene scene = new Scene(fxmlLoader.load(), 600, 440);
+        Scene scene = new Scene(fxmlLoader.load(), 600, 400);
 
         Stage stage = (Stage) ((Node) (actionEvent.getSource()))
                 .getScene().getWindow();

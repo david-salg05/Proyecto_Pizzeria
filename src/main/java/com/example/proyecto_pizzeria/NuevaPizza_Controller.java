@@ -69,7 +69,7 @@ public class NuevaPizza_Controller {
 
     public void volver(ActionEvent actionEvent) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("drawerProp.fxml"));
-        Scene scene = new Scene(fxmlLoader.load(), 600, 440);
+        Scene scene = new Scene(fxmlLoader.load(), 600, 400);
         Stage stage = (Stage)((Node)(actionEvent.getSource())).getScene().getWindow();
 
         stage.setTitle("Bella Pizza - Propietario");

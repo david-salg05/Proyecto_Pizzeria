@@ -1,23 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.Registro_Controller">
+<AnchorPane prefHeight="382.0" prefWidth="621.0" stylesheets="@../../../css/estilo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.Registro_Controller">
    <children>
       <Label layoutX="72.0" layoutY="21.0" prefHeight="40.0" prefWidth="87.0" text="Registro">
          <font>
             <Font size="20.0" />
          </font>
       </Label>
-      <Label layoutX="72.0" layoutY="54.0" prefHeight="27.0" prefWidth="139.0" text="Crea tu cuenta de cliente" />
+      <Label layoutX="72.0" layoutY="54.0" prefHeight="27.0" prefWidth="239.0" styleClass="secundario" text="Crea tu cuenta de cliente" />
       <TextField fx:id="nombre" layoutX="72.0" layoutY="100.0" promptText="Nombre y apellidos" />
       <TextField fx:id="usuario" layoutX="70.0" layoutY="140.0" promptText="Usuario" />
       <TextField fx:id="correo" layoutX="72.0" layoutY="180.0" promptText="Correo electrónico" />
       <TextField fx:id="contrasenha1" layoutX="72.0" layoutY="223.0" promptText="Contraseña" />
       <TextField fx:id="contrasenha2" layoutX="70.0" layoutY="267.0" promptText="Confirmar contraseña" />
-      <Button layoutX="107.0" layoutY="334.0" mnemonicParsing="false" onAction="#registrarse" text="Registrarse" />
-      <Button layoutX="263.0" layoutY="334.0" mnemonicParsing="false" onAction="#volver" text="Volver al login " />
+      <Button layoutX="55.0" layoutY="334.0" mnemonicParsing="false" onAction="#registrarse" text="Registrarse" />
+      <Button layoutX="171.0" layoutY="334.0" mnemonicParsing="false" onAction="#volver" text="Volver al login " />
+      <ImageView fitHeight="400.0" fitWidth="300.0" layoutX="322.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imagenes/Registro.jpg" />
+         </image>
+      </ImageView>
    </children>
 </AnchorPane>
