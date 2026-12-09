@@ -1,24 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.Pizzas_Controller">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../../css/estilo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.Pizzas_Controller">
    <children>
-      <Label layoutX="51.0" layoutY="29.0" text="GESTIÓN DE PIZZAS">
+      <Label layoutX="34.0" layoutY="39.0" stylesheets="@../../../../css/estilo.css" text="GESTIÓN DE PIZZAS">
          <font>
             <Font size="20.0" />
          </font>
       </Label>
-      <Button layoutX="449.0" layoutY="31.0" mnemonicParsing="false" onAction="#nuevaPizza" text="+ Nueva pizza" />
-      <TableView fx:id="tablaPizzas" layoutX="80.0" layoutY="109.0" prefHeight="200.0" prefWidth="440.0">
+      <Button layoutX="470.0" layoutY="38.0" mnemonicParsing="false" onAction="#nuevaPizza" text="+ Nueva pizza" />
+      <TableView fx:id="tablaPizzas" layoutX="34.0" layoutY="109.0" prefHeight="259.0" prefWidth="546.0" styleClass="table-cell">
         <columns>
-          <TableColumn fx:id="columnaNombre" prefWidth="119.33334350585938" text="Nombre" />
-          <TableColumn fx:id="columnaPrecio" prefWidth="79.00001525878906" text="Precio" />
-            <TableColumn fx:id="columnaStock" prefWidth="113.66668701171875" text="Stock" />
-            <TableColumn fx:id="columnaAcciones" prefWidth="130.33328247070312" text="Acciones" />
+          <TableColumn fx:id="columnaNombre" prefWidth="140.3333282470703" text="Nombre" />
+          <TableColumn fx:id="columnaPrecio" prefWidth="114.0" text="Precio" />
+            <TableColumn fx:id="columnaStock" prefWidth="114.66668701171875" text="Stock" />
+            <TableColumn fx:id="columnaAcciones" prefWidth="180.3333740234375" text="Acciones" />
         </columns>
       </TableView>
+      <ImageView fitHeight="55.0" fitWidth="56.0" layoutX="244.0" layoutY="27.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../imagenes/PizzaLogo2.png" />
+         </image>
+      </ImageView>
    </children>
 </AnchorPane>

@@ -90,6 +90,12 @@
     -fx-text-fill: #A32C1C;
 }
 
+/* Fondo de los VBox para ver el contraste con el fondo de la pantalla */
 .fondo_VBox {
     -fx-background-color: #FFFFFF;
+}
+
+/* Alineacion del texto de la tabla */
+.table-cell {
+    -fx-alignment: CENTER;
 }
