@@ -70,7 +70,7 @@ public class Login_Controller {
                 usuarioActual = UsuarioDAO.devolverUsuario(usu, contr);
 
                 FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("drawerProp.fxml"));
-                Scene scene = new Scene(fxmlLoader.load(), 600, 400);
+                Scene scene = new Scene(fxmlLoader.load(), 735, 400);
                 Stage stage = (Stage)((Node)(actionEvent.getSource())).getScene().getWindow();
 
                 stage.setTitle("Bella Pizza - Propietario");
@@ -81,7 +81,7 @@ public class Login_Controller {
                 usuarioActual = UsuarioDAO.devolverUsuario(usu, contr);
 
                 FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("drawerCli.fxml"));
-                Scene scene = new Scene(fxmlLoader.load(), 600, 400);
+                Scene scene = new Scene(fxmlLoader.load(), 735, 400);
                 Stage stage = (Stage)((Node)(actionEvent.getSource())).getScene().getWindow();
 
                 stage.setTitle("Bella Pizza - Cliente");

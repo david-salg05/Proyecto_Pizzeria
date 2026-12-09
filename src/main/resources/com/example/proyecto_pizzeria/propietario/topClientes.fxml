@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.TopClientes_Controller">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" styleClass="pantalla-degradada" stylesheets="@../../../../css/estilo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.TopClientes_Controller">
    <children>
-      <Label layoutX="54.0" layoutY="21.0" text="Clientes que más compran">
+      <Label layoutX="55.0" layoutY="43.0" text="Clientes que más compran">
          <font>
             <Font size="20.0" />
          </font>
@@ -17,5 +18,10 @@
           <TableColumn fx:id="pedidosCol" prefWidth="203.33331298828125" text="Nº de pedidos" />
         </columns>
       </TableView>
+      <ImageView fitHeight="73.0" fitWidth="74.0" layoutX="306.0" layoutY="17.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../imagenes/topClientes.png" />
+         </image>
+      </ImageView>
    </children>
 </AnchorPane>

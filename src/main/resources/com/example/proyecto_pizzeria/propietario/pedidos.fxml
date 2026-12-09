@@ -1,23 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.Pedidos_Controller">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" styleClass="pantalla-degradada" stylesheets="@../../../../css/estilo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.Pedidos_Controller">
    <children>
-      <Label layoutX="66.0" layoutY="14.0" text="Pedidos">
+      <Label layoutX="254.0" layoutY="44.0" text="PEDIDOS">
          <font>
             <Font size="20.0" />
          </font>
       </Label>
-      <TableView fx:id="tablaPedidos" layoutX="64.0" layoutY="100.0" prefHeight="200.0" prefWidth="480.0">
+      <TableView fx:id="tablaPedidos" layoutX="19.0" layoutY="101.0" prefHeight="241.0" prefWidth="562.0">
         <columns>
           <TableColumn fx:id="cliente" prefWidth="106.66669464111328" text="Cliente" />
-          <TableColumn fx:id="fecha" prefWidth="125.33332824707031" text="Fecha" />
-            <TableColumn fx:id="pizzas" prefWidth="122.0" text="Pizzas" />
-            <TableColumn fx:id="estado" prefWidth="124.66665649414062" text="Estado" />
+          <TableColumn fx:id="fecha" prefWidth="132.33335876464844" text="Fecha" />
+            <TableColumn fx:id="pizzas" prefWidth="94.0" text="Pizzas" />
+            <TableColumn fx:id="estado" prefWidth="227.99996948242188" text="Estado" />
         </columns>
       </TableView>
+      <ImageView fitHeight="61.0" fitWidth="64.0" layoutX="354.0" layoutY="24.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../imagenes/pedidos.png" />
+         </image>
+      </ImageView>
    </children>
 </AnchorPane>

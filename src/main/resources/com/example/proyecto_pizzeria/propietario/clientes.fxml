@@ -4,7 +4,7 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.Clientes_Controller">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" styleClass="pantalla-degradada" stylesheets="@../../../../css/estilo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.Clientes_Controller">
    <children>
       <Label layoutX="82.0" layoutY="24.0" text="Listado de clientes">
          <font>
@@ -12,12 +12,12 @@
          </font>
       </Label>
       <TextField fx:id="barraBuscar" layoutX="82.0" layoutY="64.0" prefHeight="25.0" prefWidth="358.0" promptText="Buscar cliente..." />
-      <TableView fx:id="tablaClientes" layoutX="80.0" layoutY="118.0" prefHeight="200.0" prefWidth="460.0">
+      <TableView fx:id="tablaClientes" layoutX="36.0" layoutY="106.0" prefHeight="212.0" prefWidth="533.0">
         <columns>
-          <TableColumn fx:id="colNombre" prefWidth="102.33333587646484" text="Nombre" />
-          <TableColumn fx:id="colUsuario" prefWidth="122.99998474121094" text="Usuario" />
-            <TableColumn fx:id="colCorreo" prefWidth="114.33331298828125" text="Correo" />
-            <TableColumn fx:id="colAcciones" prefWidth="119.66665649414062" text="Acciones" />
+          <TableColumn fx:id="colNombre" prefWidth="113.66665267944336" text="Nombre" />
+          <TableColumn fx:id="colUsuario" prefWidth="109.33331298828125" text="Usuario" />
+            <TableColumn fx:id="colCorreo" prefWidth="138.66665649414062" text="Correo" />
+            <TableColumn fx:id="colAcciones" prefWidth="172.66668701171875" text="Acciones" />
         </columns>
       </TableView>
       <Button layoutX="470.0" layoutY="64.0" mnemonicParsing="false" onAction="#buscar" text="Buscar" />

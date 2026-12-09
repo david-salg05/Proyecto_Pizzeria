@@ -99,3 +99,24 @@
 .table-cell {
     -fx-alignment: CENTER;
 }
+
+/* Fondo de pantalla degradado */
+.pantalla-degradada {
+    -fx-background-color: linear-gradient(to bottom, #F7EFE2 0%, #EFE5D5 100%);
+}
+
+/* ComboBox */
+.table-cell .combo-box {
+    -fx-background-color: #C73B28;
+    -fx-background-radius: 15px;
+    -fx-border-radius: 15px;
+    -fx-padding: 4px 10px;
+    -fx-cursor: hand;
+}
+
+.table-cell .combo-box .list-cell {
+     -fx-font-size: 13px;
+     -fx-font-family: "Georgia", "Times New Roman", serif;
+     -fx-alignment: CENTER;
+    -fx-cursor: hand;
+ }

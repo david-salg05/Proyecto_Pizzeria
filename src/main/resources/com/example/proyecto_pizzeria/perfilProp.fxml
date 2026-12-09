@@ -1,24 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.PerfilProp_Controller">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../css/estilo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.PerfilProp_Controller">
    <children>
-      <Label layoutX="232.0" layoutY="42.0" text="Modificar perfil">
+      <Label layoutX="114.0" layoutY="42.0" text="Modificar perfil">
          <font>
             <Font size="20.0" />
          </font>
       </Label>
-      <Label layoutX="151.0" layoutY="111.0" text="Nombre y apellidos:" />
-      <Label layoutX="151.0" layoutY="146.0" text="Nombre de usuario:" />
-      <Label layoutX="151.0" layoutY="182.0" text="Correo electrónico:" />
-      <Label layoutX="151.0" layoutY="215.0" text="Contraseña:" />
-      <TextField fx:id="nombre" layoutX="280.0" layoutY="107.0" />
-      <TextField fx:id="usuario" layoutX="280.0" layoutY="142.0" />
-      <TextField fx:id="correo" layoutX="280.0" layoutY="178.0" />
-      <TextField fx:id="contrasenha" layoutX="280.0" layoutY="211.0" />
-      <Button layoutX="178.0" layoutY="299.0" mnemonicParsing="false" onAction="#guardar" text="Guardar" />
+      <Label layoutX="21.0" layoutY="96.0" prefHeight="21.0" prefWidth="195.0" text="Nombre y apellidos:">
+         <font>
+            <Font size="13.0" />
+         </font></Label>
+      <Label layoutX="21.0" layoutY="146.0" text="Nombre de usuario:" />
+      <Label layoutX="24.0" layoutY="200.0" text="Correo electrónico:" />
+      <Label layoutX="21.0" layoutY="248.0" text="Contraseña:" />
+      <TextField fx:id="nombre" layoutX="222.0" layoutY="92.0" />
+      <TextField fx:id="usuario" layoutX="222.0" layoutY="142.0" />
+      <TextField fx:id="correo" layoutX="222.0" layoutY="196.0" />
+      <TextField fx:id="contrasenha" layoutX="222.0" layoutY="254.0" />
+      <Button layoutX="167.0" layoutY="333.0" mnemonicParsing="false" onAction="#guardar" text="Guardar" />
+      <ImageView fitHeight="134.0" fitWidth="127.0" layoutX="473.0" layoutY="-1.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imagenes/perfil.png" />
+         </image>
+      </ImageView>
    </children>
 </AnchorPane>
