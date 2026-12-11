@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
 <StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.DrawerCli_Controller">
@@ -9,13 +10,17 @@
          <left>
             <VBox prefHeight="400.0" prefWidth="143.0" BorderPane.alignment="CENTER">
                <children>
-                  <AnchorPane prefHeight="418.0" prefWidth="143.0">
+                  <AnchorPane prefHeight="418.0" prefWidth="143.0" styleClass="fondo_drawer" stylesheets="@../../../css/estilo.css">
                      <children>
-                        <Button fx:id="inicio" layoutX="47.0" layoutY="126.0" mnemonicParsing="false" onAction="#mostrarInicio" text="Inicio" />
-                        <Button fx:id="carta" layoutX="47.0" layoutY="174.0" mnemonicParsing="false" onAction="#mostrarCarta" text="Carta" />
-                        <Button fx:id="pedidos" layoutX="46.0" layoutY="220.0" mnemonicParsing="false" onAction="#mostrarPedidos" text="Mis pedidos" />
-                        <Button fx:id="perfil" layoutX="46.0" layoutY="272.0" mnemonicParsing="false" onAction="#mostrarPerfil" text="Mi perfil" />
-                        <Button layoutX="46.0" layoutY="321.0" mnemonicParsing="false" onAction="#cerrarSesion" text="Cerrar sesión" />
+                        <Button fx:id="inicio" layoutX="40.0" layoutY="126.0" mnemonicParsing="false" onAction="#mostrarInicio" styleClass="boton_drawer" text="Inicio" />
+                        <Button fx:id="carta" layoutX="41.0" layoutY="175.0" mnemonicParsing="false" onAction="#mostrarCarta" styleClass="boton_drawer" text="Carta" />
+                        <Button fx:id="pedidos" layoutX="19.0" layoutY="226.0" mnemonicParsing="false" onAction="#mostrarPedidos" styleClass="boton_drawer" text="Mis pedidos" />
+                        <Button fx:id="perfil" layoutX="30.0" layoutY="273.0" mnemonicParsing="false" onAction="#mostrarPerfil" styleClass="boton_drawer" text="Mi perfil" />
+                        <Button layoutX="14.0" layoutY="320.0" mnemonicParsing="false" onAction="#cerrarSesion" styleClass="boton_drawer_cs" text="Cerrar sesión" />
+                        <ImageView fitHeight="83.0" fitWidth="120.0" layoutX="30.0" layoutY="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../../../imagenes/Porcion_pizza.png" />
+                           </image></ImageView>
                      </children>
                   </AnchorPane>
                </children>

@@ -1,19 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane fx:id="anchor" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.main.clientes.Inicio_Controller">
+<AnchorPane fx:id="anchor" prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../../css/estilo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.main.clientes.Inicio_Controller">
    <children>
-      <Label layoutX="197.0" layoutY="14.0" text="Bienvenido a Bella Pizza!">
+      <Label layoutX="188.0" layoutY="24.0" text="Bienvenido a Bella Pizza!">
          <font>
             <Font size="20.0" />
          </font>
       </Label>
-      <Label layoutX="219.0" layoutY="55.0" text="Disfruta de nuestras deliciosas pizzas" />
-      <Button layoutX="54.0" layoutY="174.0" mnemonicParsing="false" onAction="#mostrarCarta" prefHeight="104.0" prefWidth="129.0" text="Nuestra carta" />
-      <Button layoutX="240.0" layoutY="174.0" mnemonicParsing="false" onAction="#mostrarPedidos" prefHeight="104.0" prefWidth="129.0" text="Mis pedidos" />
-      <Button layoutX="414.0" layoutY="174.0" mnemonicParsing="false" onAction="#mostrarPerfil" prefHeight="104.0" prefWidth="129.0" text="Mi perfil" />
+      <Label layoutX="199.0" layoutY="56.0" styleClass="secundario" text="Disfruta de nuestras deliciosas pizzas" />
+      <Button layoutX="55.0" layoutY="116.0" mnemonicParsing="false" onAction="#mostrarCarta" prefHeight="110.0" prefWidth="150.0" />
+      <Button layoutX="230.0" layoutY="116.0" mnemonicParsing="false" onAction="#mostrarPedidos" prefHeight="110.0" prefWidth="150.0" />
+      <Button layoutX="405.0" layoutY="116.0" mnemonicParsing="false" onAction="#mostrarPerfil" prefHeight="110.0" prefWidth="150.0" />
+      <ImageView fitHeight="50.0" fitWidth="61.0" layoutX="100.0" layoutY="121.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../imagenes/PizzaLogo2.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="67.0" layoutY="181.0" text="Nuestra carta" />
+      <ImageView fitHeight="49.0" fitWidth="49.0" layoutX="281.0" layoutY="125.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../imagenes/Carrito_Logo.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="249.0" layoutY="181.0" text="Mis pedidos" />
+      <ImageView fitHeight="57.0" fitWidth="65.0" layoutX="452.0" layoutY="121.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../imagenes/Clientes_Logo.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="440.0" layoutY="181.0" text="Mi perfil" />
+      <ImageView fitHeight="130.0" fitWidth="612.0" layoutX="1.0" layoutY="270.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../imagenes/PizzaInicio.png" />
+         </image>
+      </ImageView>
    </children>
 </AnchorPane>
