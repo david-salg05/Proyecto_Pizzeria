@@ -3,6 +3,7 @@ package com.example.proyecto_pizzeria.DAO;
 
 import com.example.proyecto_pizzeria.entity.Pedido;
 import com.example.proyecto_pizzeria.entity.Pizza;
+import com.example.proyecto_pizzeria.entity.Producto;
 import com.example.proyecto_pizzeria.entity.Usuario;
 
 import java.sql.Connection;
@@ -538,5 +539,34 @@ public class UsuarioDAO {
         con.close();
 
         return lista;
+    }
+
+    public static ArrayList<Producto> devolverProductosCarta() throws SQLException {
+
+        String sql = "SELECT nombre, imagen FROM pizzas WHERE activa = TRUE;";
+
+        ArrayList<Producto> listaProductos = new ArrayList<>();
+
+        Connection con = conexionBD.abrirConexion();
+
+        PreparedStatement ps = con.prepareStatement(sql);
+
+        ResultSet rs = ps.executeQuery();
+
+        while (rs.next()) {
+
+            Producto p = new Producto();
+
+            p.setNombre(rs.getString("nombre"));
+            p.setImagen(rs.getString("imagen"));
+
+            listaProductos.add(p);
+        }
+
+        rs.close();
+        ps.close();
+        con.close();
+
+        return listaProductos;
     }
 }
