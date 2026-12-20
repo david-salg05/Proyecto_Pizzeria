@@ -16,4 +16,5 @@ public class Usuario {
     private String tipo;
     private boolean activo;
     private int total_pedidos;
+    private int id;
 }

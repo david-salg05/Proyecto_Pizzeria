@@ -473,6 +473,7 @@ public class UsuarioDAO {
         if (rs.next()) {
             us = new Usuario();
 
+            us.setId(rs.getInt("id"));
             us.setNombre(rs.getString("nombre"));
             us.setUsuario(rs.getString("usuario"));
             us.setEmail(rs.getString("email"));
@@ -541,9 +542,10 @@ public class UsuarioDAO {
         return lista;
     }
 
+
     public static ArrayList<Producto> devolverProductosCarta() throws SQLException {
 
-        String sql = "SELECT nombre, imagen FROM pizzas WHERE activa = TRUE;";
+        String sql = "SELECT id, nombre, precio, imagen FROM pizzas WHERE activa = TRUE;";
 
         ArrayList<Producto> listaProductos = new ArrayList<>();
 
@@ -557,7 +559,9 @@ public class UsuarioDAO {
 
             Producto p = new Producto();
 
+            p.setId(rs.getInt("id"));
             p.setNombre(rs.getString("nombre"));
+            p.setPrecio(rs.getDouble("precio"));
             p.setImagen(rs.getString("imagen"));
 
             listaProductos.add(p);
@@ -565,8 +569,27 @@ public class UsuarioDAO {
 
         rs.close();
         ps.close();
-        con.close();
-
         return listaProductos;
+    }
+
+    public static void insertarPedido(int idUsuario, Producto p) throws SQLException {
+
+        String sql = "INSERT INTO pedidos (id_usuario, id_pizza, cantidad, precio, importe, estado) " +
+                "VALUES (?, ?, ?, ?, ?, ?)";
+
+        Connection con = conexionBD.abrirConexion();
+
+        PreparedStatement ps = con.prepareStatement(sql);
+
+        ps.setInt(1, idUsuario);
+        ps.setInt(2, p.getId());
+        ps.setInt(3, 1);
+        ps.setDouble(4, p.getPrecio());
+        ps.setDouble(5, p.getPrecio());
+        ps.setString(6, "Pendiente");
+
+        ps.executeUpdate();
+
+        ps.close();
     }
 }
