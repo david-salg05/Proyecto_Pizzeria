@@ -1,3 +1,4 @@
+
 package com.example.proyecto_pizzeria.main.clientes;
 
 import com.example.proyecto_pizzeria.DAO.UsuarioDAO;
@@ -7,14 +8,12 @@ import com.example.proyecto_pizzeria.entity.Producto;
 import javafx.fxml.FXML;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
-
 import javafx.scene.control.Alert;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.ScrollPane;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
-
 import javafx.scene.layout.AnchorPane;
 import javafx.scene.layout.ColumnConstraints;
 import javafx.scene.layout.GridPane;
@@ -50,26 +49,22 @@ public class Carta_Controller {
         });
 
         scroll.setFitToWidth(true);
-        scroll.setFitToHeight(false);
         VBox.setVgrow(scroll, Priority.ALWAYS);
 
         cargarProductos();
     }
 
     private void cargarProductos() {
+
         try {
-            ArrayList<Producto> listaProductos =
-                    UsuarioDAO.devolverProductosCarta();
+            ArrayList<Producto> listaProductos = UsuarioDAO.devolverProductosCarta();
 
             GridPane grid = new GridPane();
+
             grid.setHgap(25);
             grid.setVgap(25);
             grid.setAlignment(Pos.TOP_CENTER);
-            grid.setMaxWidth(Double.MAX_VALUE);
-
-            grid.prefWidthProperty().bind(
-                    scroll.widthProperty().subtract(60)
-            );
+            grid.prefWidthProperty().bind(scroll.widthProperty().subtract(60));
 
             for (int i = 0; i < 3; i++) {
                 ColumnConstraints columna = new ColumnConstraints();
@@ -83,8 +78,8 @@ public class Carta_Controller {
             int fila = 0;
 
             for (Producto p : listaProductos) {
-                VBox tarjeta = crearTarjeta(p);
-                grid.add(tarjeta, columna, fila);
+
+                grid.add(crearTarjeta(p), columna, fila);
 
                 columna++;
 
@@ -105,42 +100,29 @@ public class Carta_Controller {
 
     private VBox crearTarjeta(Producto p) {
 
-        VBox tarjeta = new VBox();
+        VBox tarjeta = new VBox(12);
         tarjeta.setAlignment(Pos.CENTER);
-        tarjeta.setSpacing(12);
         tarjeta.setPadding(new Insets(15));
         tarjeta.setPrefHeight(320);
         tarjeta.setMaxWidth(Double.MAX_VALUE);
         tarjeta.setMinWidth(0);
+        tarjeta.getStyleClass().add("tarjeta-pizza");
 
-        tarjeta.setStyle(
-                "-fx-background-color: white;" +
-                        "-fx-background-radius: 12;" +
-                        "-fx-border-radius: 12;" +
-                        "-fx-border-color: #eeeeee;" +
-                        "-fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.12), 6, 0, 0, 3);"
-        );
+        Label nombre = new Label(p.getNombre());
+        nombre.getStyleClass().add("nombre-pizza");
 
-        Label lblNombre = new Label(p.getNombre());
-        lblNombre.setStyle(
-                "-fx-font-size: 19px;" +
-                        "-fx-font-weight: bold;" +
-                        "-fx-text-fill: #222222;"
-        );
-
-        ImageView imgProducto = new ImageView();
-        imgProducto.setFitWidth(190);
-        imgProducto.setFitHeight(145);
-        imgProducto.setPreserveRatio(true);
-        imgProducto.setSmooth(true);
+        ImageView imagen = new ImageView();
+        imagen.setFitWidth(190);
+        imagen.setFitHeight(145);
+        imagen.setPreserveRatio(true);
 
         URL ruta = getClass().getResource("/imagenes/" + p.getImagen());
 
         if (ruta != null) {
-            Image imagen = new Image(ruta.toExternalForm());
+            Image img = new Image(ruta.toExternalForm());
 
-            if (!imagen.isError()) {
-                imgProducto.setImage(imagen);
+            if (!img.isError()) {
+                imagen.setImage(img);
             } else {
                 System.out.println("Error al cargar: " + p.getImagen());
             }
@@ -148,37 +130,19 @@ public class Carta_Controller {
             System.out.println("No se encuentra: " + p.getImagen());
         }
 
-        Label lblPrecio = new Label(
+        Label precio = new Label(
                 String.format(new Locale("es", "ES"), "%.2f €", p.getPrecio())
         );
+        precio.getStyleClass().add("precio-pizza");
 
-        lblPrecio.setStyle(
-                "-fx-font-size: 20px;" +
-                        "-fx-font-weight: bold;" +
-                        "-fx-text-fill: #a00000;"
-        );
+        Button comprar = new Button("Comprar");
+        comprar.setPrefWidth(160);
+        comprar.setPrefHeight(40);
+        comprar.getStyleClass().add("boton-comprar");
 
-        Button btnComprar = new Button("Comprar");
-        btnComprar.setPrefWidth(160);
-        btnComprar.setPrefHeight(40);
+        comprar.setOnAction(event -> confirmarCompra(p));
 
-        btnComprar.setStyle(
-                "-fx-background-color: #a00000;" +
-                        "-fx-text-fill: white;" +
-                        "-fx-font-size: 15px;" +
-                        "-fx-font-weight: bold;" +
-                        "-fx-background-radius: 8;" +
-                        "-fx-cursor: hand;"
-        );
-
-        btnComprar.setOnAction(event -> confirmarCompra(p));
-
-        tarjeta.getChildren().addAll(
-                imgProducto,
-                lblNombre,
-                lblPrecio,
-                btnComprar
-        );
+        tarjeta.getChildren().addAll(imagen, nombre, precio, comprar);
 
         return tarjeta;
     }
@@ -214,16 +178,14 @@ public class Carta_Controller {
 
                 } catch (SQLException e) {
                     e.printStackTrace();
-
-                    mostrarError(
-                            "No se ha podido guardar tu pedido en la base de datos."
-                    );
+                    mostrarError("No se ha podido guardar tu pedido en la base de datos.");
                 }
             }
         });
     }
 
     private void mostrarError(String mensaje) {
+
         Alert alerta = new Alert(Alert.AlertType.ERROR);
         alerta.setTitle("Bella Pizza");
         alerta.setHeaderText("Error");

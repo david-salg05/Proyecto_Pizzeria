@@ -1,9 +1,10 @@
+
 /* Fondo de la ventana */
 .root {
     -fx-background-color: #F7EFE2;
 }
 
-/* Título principal*/
+/* Label general */
 .label {
     -fx-text-fill: #2B1B12;
     -fx-font-size: 18px;
@@ -11,7 +12,7 @@
     -fx-font-family: "Georgia", "Times New Roman", serif;
 }
 
-/* Label secundario*/
+/* Label secundario */
 .label.secundario {
     -fx-text-fill: #7D6857;
     -fx-font-size: 11px;
@@ -66,7 +67,6 @@
     -fx-background-radius: 10px;
 }
 
-
 .boton_drawer:hover {
     -fx-background-color: rgba(255, 253, 249, 0.2);
     -fx-text-fill: #FFFDF9;
@@ -90,12 +90,12 @@
     -fx-text-fill: #A32C1C;
 }
 
-/* Fondo de los VBox para ver el contraste con el fondo de la pantalla */
+/* Fondo de los VBox */
 .fondo_VBox {
     -fx-background-color: #FFFFFF;
 }
 
-/* Alineacion del texto de la tabla */
+/* Alineación del texto de la tabla */
 .table-cell {
     -fx-alignment: CENTER;
 }
@@ -115,8 +115,97 @@
 }
 
 .table-cell .combo-box .list-cell {
-     -fx-font-size: 13px;
-     -fx-font-family: "Georgia", "Times New Roman", serif;
-     -fx-alignment: CENTER;
+    -fx-font-size: 13px;
+    -fx-font-family: "Georgia", "Times New Roman", serif;
+    -fx-alignment: CENTER;
     -fx-cursor: hand;
- }
+}
+
+
+/* ================================= */
+/* ESTILOS DE LA CARTA DE PIZZAS     */
+/* ================================= */
+
+/* Fondo principal de la carta */
+.pantalla-carta {
+    -fx-background-color: #F7EFE2;
+    -fx-padding: 20px;
+}
+
+/* Título NUESTRA CARTA */
+.titulo-carta {
+    -fx-text-fill: #2B1B12;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Georgia", "Times New Roman", serif;
+    -fx-padding: 5px 0 10px 5px;
+}
+
+/* Scroll de los productos */
+.scroll-carta {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-carta > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Contenedor de los productos */
+.contenedor-productos {
+    -fx-background-color: transparent;
+    -fx-padding: 10px;
+}
+
+/* Grid de las pizzas */
+.grid-carta {
+    -fx-background-color: transparent;
+}
+
+/* Tarjeta individual de cada pizza */
+.tarjeta-pizza {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 15px;
+    -fx-border-color: #DFD1BE;
+    -fx-border-radius: 15px;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(three-pass-box, rgba(43,27,18,0.15), 8, 0, 0, 3);
+}
+
+/* Nombre de la pizza */
+.nombre-pizza {
+    -fx-text-fill: #2B1B12;
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Georgia", "Times New Roman", serif;
+}
+
+/* Imagen de la pizza */
+.imagen-pizza {
+    -fx-smooth: true;
+}
+
+/* Precio de la pizza */
+.precio-pizza {
+    -fx-text-fill: #C73B28;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Georgia", "Times New Roman", serif;
+}
+
+/* Botón comprar */
+.boton-comprar {
+    -fx-background-color: #C73B28;
+    -fx-text-fill: #FFFDF9;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Georgia", "Times New Roman", serif;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-cursor: hand;
+}
+
+.boton-comprar:hover {
+    -fx-background-color: #A32C1C;
+}
